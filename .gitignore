@@ -1,0 +1,42 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local secrets and credentials (never commit)
+.env
+.env.*
+!.env.example
+credentials.json
+client_secret*.json
+*.pem
+*.key
+
+# Large or personal media drafts (store finals under assets/ with intentional commits)
+*.mov
+*.mp4
+*.mxf
+*.aep
+*.prproj
+*.fcpxml
+drafts/
+raw-footage/
+private/
+
+# OS / temp
+Thumbs.db
+tmp/
+temp/
+*.log
+
+# Node / tooling (if added later for scripts)
+node_modules/
+dist/
+.cache/
